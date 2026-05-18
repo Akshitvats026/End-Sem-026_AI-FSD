@@ -1,0 +1,185 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.filterSection {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.searchBox, .filterBox {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 1rem;
+  flex: 1;
+}
+
+.searchIcon, .filterIcon {
+  color: var(--text-muted);
+  margin-right: 0.75rem;
+}
+
+.searchInput, .filterSelect {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  background: transparent;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+}
+
+.employeeTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employeeTable th {
+  text-align: left;
+  padding: 1.25rem 1.5rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 1px solid #F0F0F0;
+  background-color: rgba(249, 250, 251, 0.5);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.employeeTable td {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #F0F0F0;
+  vertical-align: middle;
+}
+
+.employeeTable tr:hover td {
+  background-color: rgba(255, 243, 205, 0.3);
+}
+
+.empNameCell {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatarMini {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.empName {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.empEmail {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.deptBadge {
+  background-color: var(--accent-green);
+  color: #2E7D32;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.scoreBar {
+  width: 100px;
+  height: 6px;
+  background-color: #E5E7EB;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0.25rem;
+}
+
+.scoreFill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.scoreText {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.skillsList {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.skillBadge {
+  background-color: #F3F4F6;
+  color: var(--text-muted);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aiBtn {
+  color: #F57F17;
+  background-color: var(--accent-yellow);
+}
+
+.aiBtn:hover {
+  background-color: #FBC02D;
+  color: white;
+}
+
+.deleteBtn {
+  color: #EF4444;
+}
+
+.deleteBtn:hover {
+  background-color: #FEF2F2;
+}
+
+.noData {
+  text-align: center;
+  padding: 3rem !important;
+  color: var(--text-muted);
+  font-style: italic;
+}

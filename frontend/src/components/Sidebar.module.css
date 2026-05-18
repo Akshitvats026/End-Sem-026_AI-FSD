@@ -1,0 +1,139 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: var(--card-bg);
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  padding: 1.5rem 0;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem 2rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-right: 0.75rem;
+}
+
+.logoText {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  margin: 1rem 1rem;
+  background-color: #FAFAFA;
+  border-radius: var(--radius-md);
+  border: 1px solid #F0F0F0;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--accent-peach);
+  color: #D84315;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-right: 0.75rem;
+}
+
+.userName {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.userRole {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.navLinks {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0 1rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-weight: 500;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+
+.navItem svg {
+  margin-right: 0.75rem;
+}
+
+.navItem:hover {
+  background-color: var(--accent-yellow);
+  color: #D84315;
+}
+
+.navItem.active {
+  background-color: var(--primary-color);
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(255, 179, 71, 0.4);
+}
+
+.logoutContainer {
+  padding: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.logoutBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem;
+  background-color: white;
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  color: var(--text-main);
+  font-weight: 500;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.logoutBtn svg {
+  margin-right: 0.5rem;
+}
+
+.logoutBtn:hover {
+  background-color: #FEF2F2;
+  border-color: #FCA5A5;
+  color: #EF4444;
+}
